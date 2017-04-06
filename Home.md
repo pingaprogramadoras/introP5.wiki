@@ -13,6 +13,7 @@ Enlace para descargar Brackets: http://brackets.io/.
 Brackets es un editor de código, de código abierto. Tiene la ventaja de que puedes ver los cambios de forma instantánea en el navegador.
 
 #### Codepen
+Codepen es un entorno de desarrollo integrado en la web para el front-end sin necesidad de tener un servidor.
 Enlace: https://codepen.io/
 
 ### P5.js Reference
