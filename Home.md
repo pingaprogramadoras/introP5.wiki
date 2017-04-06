@@ -1,9 +1,20 @@
 # InstallFest
 
-
-## Descarga el editor de P5.js
+## ¿Qué necesitamos para empezar?
+### Una IDE (entorno de desarrollo integrado)
+P5.js tiene una IDE propia. Está obsoleta pero aún se puede descargar la última versión que se lanzó en este enlace:
 https://github.com/processing/p5.js-editor/releases/tag/v0.6.2
+En la actualidad se está desarrollando una nueva versión para usarla directamente en el browser.
 
-## P5.js Reference
-https://p5js.org/reference/
+### Alternativas
+#### Brackets
+Enlace para descargar Brackets: http://brackets.io/.
+
+Brackets es un editor de código, de código abierto. Tiene la ventaja de que puedes ver los cambios de forma instantánea en el navegador.
+
+#### Codepen
+Enlace: https://codepen.io/
+
+### P5.js Reference
+Documentación de P5.js: https://p5js.org/reference/
 
