@@ -1,4 +1,3 @@
-# Dibujar con P5
 Puedes encontrar toda la documentación de P5.js aquí: [P5 Reference](https://p5js.org/reference/)
 
 ![Sistema de coordenadas](https://github.com/pingaprogramadoras/introP5/blob/master/images/sistema-coordenadas.jpg)
