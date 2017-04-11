@@ -1,5 +1,5 @@
 # Dibujar con P5
-[P5 Reference](https://p5js.org/reference/)
+Puedes encontrar toda la documentación de P5.js aquí: [P5 Reference](https://p5js.org/reference/)
 
 ![Sistema de coordenadas](https://github.com/pingaprogramadoras/introP5/blob/master/images/sistema-coordenadas.jpg)
 
@@ -28,11 +28,14 @@ Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 
 El orden de las sentencias es muy importante porque determina el orden en el que se dibujan las cosas
 
+## Práctica 00
+Dibujar algunas formas en un canvas
+
 ## Color
 Notaciones más comunes en programación para colores:
-* *HEX* Hexadecimal. Ej:  #0f1ad8
-* *RGB* por red, green, blue (rojo, verde, azul). Ej: rgb(15, 26, 216)
-* *HSL* por hue, saturation, lightness (matiz, saturación, luminosidad). Ej: hsl(237°, 87%, 45%) 
+* **HEX** Hexadecimal. Ej:  #0f1ad8
+* **RGB** red, green, blue (rojo, verde, azul). Ej: rgb(15, 26, 216)
+* **HSL** hue, saturation, lightness (matiz, saturación, luminosidad). Ej: hsl(237°, 87%, 45%) 
 
 Herramientas para gestionar los colores
 * [Color Picker de google (sencillo)](https://www.google.es/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#safe=off&q=colorpicker)
@@ -49,6 +52,8 @@ Herramientas para gestionar los colores
 En el taller vamos a usar fundamentalmente RGB. RGB consigue el color que queremos mezclando cierta cantidad de rojo, de verde y de azul.
 ![RGB](https://github.com/pingaprogramadoras/introP5/blob/master/images/rgb-peq.png)  
 El rango de la cantidad de cada color que queremos mezclar va de 0 a 255 (256 valores).  
-0 significa ausencia de color.  
-255 es la cantidad máxima de ese color.  
-Ejemplo para hacer un relleno en rojo: fill(255, 0, 0)
+0 significa ausencia de color. 255 es la cantidad máxima de ese color.  
+Ejemplo para hacer un relleno en rojo: fill(255, 0, 0)  
+
+## Práctica 01 
+Añadir colores a la práctica 00
