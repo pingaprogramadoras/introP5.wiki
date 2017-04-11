@@ -1,4 +1,5 @@
 # Dibujar con P5
+[P5 Reference](https://p5js.org/reference/)
 
 ![Sistema de coordenadas](https://github.com/pingaprogramadoras/introP5/blob/master/images/sistema-coordenadas.jpg)
 
@@ -15,11 +16,9 @@ function draw () {
 }
 ```
 
-## Funciones básicas
-[P5 Reference](https://p5js.org/reference/)
-### Setting
+### Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 [createCanvas()](https://p5js.org/reference/#/p5/createCanvas)   
-### Shape (2D primitives)
+### Funciones para dibujar formas básicas (2D primitives shapes)
 [ellipse()](https://p5js.org/reference/#/p5/ellipse)  
 [line()](https://p5js.org/reference/#/p5/line)  
 [point()](https://p5js.org/reference/#/p5/point)  
