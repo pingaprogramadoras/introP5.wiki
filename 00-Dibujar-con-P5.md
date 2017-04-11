@@ -26,6 +26,8 @@ Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 [rect()](https://p5js.org/reference/#/p5/rect)  
 [triangle()](https://p5js.org/reference/#/p5/triangle)  
 
+El orden de las sentencias es muy importante porque determina el orden en el que se dibujan las cosas
+
 ## Color
 Notaciones más comunes en programación para colores:
 * HEX Hexadecimal. Ej:  #0f1ad8
