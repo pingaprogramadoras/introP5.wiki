@@ -18,12 +18,7 @@ function draw () {
 ## Funciones básicas
 [P5 Reference](https://p5js.org/reference/)
 ### Setting
-[createCanvas()](https://p5js.org/reference/#/p5/createCanvas)  
-[background()](https://p5js.org/reference/#/p5/background)  
-[fill()](https://p5js.org/reference/#/p5/fill)  
-[noFill()](https://p5js.org/reference/#/p5/noFill)  
-[stroke()](https://p5js.org/reference/#/p5/stroke)  
-[noStroke()](https://p5js.org/reference/#/p5/noStroke)  
+[createCanvas()](https://p5js.org/reference/#/p5/createCanvas)   
 ### Shape (2D primitives)
 [ellipse()](https://p5js.org/reference/#/p5/ellipse)  
 [line()](https://p5js.org/reference/#/p5/line)  
@@ -42,5 +37,10 @@ Herramientas para gestionar los colores
 * [Color Picker de Mozilla Developer](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Colors/Color_picker_tool)
 * [Color Theory (avanzado)](https://tallys.github.io/color-theory/#start)
 
-
+## Funciones básicas para manejar colores
+[background() - color del fondo](https://p5js.org/reference/#/p5/background)  
+[fill() - color de relleno](https://p5js.org/reference/#/p5/fill)  
+[noFill() - sin relleno](https://p5js.org/reference/#/p5/noFill)  
+[stroke() - color del borde](https://p5js.org/reference/#/p5/stroke)  
+[noStroke() - sin borde](https://p5js.org/reference/#/p5/noStroke) 
 
