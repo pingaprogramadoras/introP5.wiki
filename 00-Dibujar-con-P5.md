@@ -16,9 +16,10 @@ function draw () {
 }
 ```
 
-### Primero necesitamos un lienzo y lo conseguimos con la siguiente función
+## Funciones básicas para dibujar formas
+Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 [createCanvas()](https://p5js.org/reference/#/p5/createCanvas)   
-### Funciones para dibujar formas básicas (2D primitives shapes)
+### 2D primitives shapes
 [ellipse()](https://p5js.org/reference/#/p5/ellipse)  
 [line()](https://p5js.org/reference/#/p5/line)  
 [point()](https://p5js.org/reference/#/p5/point)  
@@ -36,7 +37,7 @@ Herramientas para gestionar los colores
 * [Color Picker de Mozilla Developer](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Colors/Color_picker_tool)
 * [Color Theory (avanzado)](https://tallys.github.io/color-theory/#start)
 
-## Funciones básicas para manejar colores
+### Funciones básicas para manejar colores
 [background() - color del fondo](https://p5js.org/reference/#/p5/background)  
 [fill() - color de relleno](https://p5js.org/reference/#/p5/fill)  
 [noFill() - sin relleno](https://p5js.org/reference/#/p5/noFill)  
