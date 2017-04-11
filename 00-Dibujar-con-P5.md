@@ -40,6 +40,7 @@ Notaciones más comunes en programación para colores:
 Herramientas para gestionar los colores
 * [Color Picker de google (sencillo)](https://www.google.es/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#safe=off&q=colorpicker)
 * [Color Picker de Mozilla Developer](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Colors/Color_picker_tool)
+* [Color Theory (avanzado)](https://tallys.github.io/color-theory/#start)
 
 
 
