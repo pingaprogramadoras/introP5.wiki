@@ -29,7 +29,7 @@ Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 El orden de las sentencias es muy importante porque determina el orden en el que se dibujan las cosas
 
 ## Práctica 00
-Dibujar algunas formas en un canvas
+Dibujar distintas figuras en el canvas usando sólo `setup()`
 
 ## Color
 Notaciones más comunes en programación para colores:
