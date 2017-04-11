@@ -6,5 +6,6 @@ Javascript define 6 tipos de datos primitivos:
 * **number** - número. 29 o 1.5
 * **string** - cadena de texto. “hola mundo”
 * **symbol**
+
 Y uno complejo:
 * **object** - objeto
