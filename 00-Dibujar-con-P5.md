@@ -47,7 +47,7 @@ Herramientas para gestionar los colores
 [noStroke() - sin borde](https://p5js.org/reference/#/p5/noStroke) 
 
 En el taller vamos a usar fundamentalmente RGB. RGB consigue el color que queremos mezclando cierta cantidad de rojo, de verde y de azul.
-![RGB](https://github.com/pingaprogramadoras/introP5/blob/master/images/rgb.png)
+![RGB](https://github.com/pingaprogramadoras/introP5/blob/master/images/rgb.png)  
 El rango de la cantidad de cada color que queremos mezclar va de 0 a 255 (256 valores).  
 0 significa ausencia de color.  
 255 es la cantidad máxima de ese color.  
