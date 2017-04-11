@@ -5,11 +5,11 @@
 ## setup() y draw()
 ```
 function setup () {
-  ...
+  // cosas que queremos que ocurran una sola vez al iniciarse el programa
 }
 
 function draw () {
-  ...
+  // cosas que queremos que ocurran continuadamente
 }
 ```
 
