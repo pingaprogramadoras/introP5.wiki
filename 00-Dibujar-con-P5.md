@@ -2,6 +2,8 @@
 
 ![Sistema de coordenadas](https://github.com/pingaprogramadoras/introP5/blob/master/images/sistema-coordenadas.jpg)
 
+rect() es una función y toma 4 argumentos (4 números)
+
 ## setup() y draw()
 ```
 function setup () {
