@@ -1,2 +1,5 @@
-* [InstallFest](https://github.com/pingaprogramadoras/introP5/wiki/InstallFest)
-* [Introducción](https://github.com/pingaprogramadoras/introP5/wiki/Introducci%C3%B3n)
+## [InstallFest](https://github.com/pingaprogramadoras/introP5/wiki/InstallFest)
+## [Introducción](https://github.com/pingaprogramadoras/introP5/wiki/Introducci%C3%B3n)
+## Currículo
+* Dibujar con P5
+* Variables y tipos de datos
