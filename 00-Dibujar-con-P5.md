@@ -57,4 +57,5 @@ El rango de la cantidad de cada color que queremos mezclar va de 0 a 255 (256 va
 Ejemplo para hacer un relleno en rojo: fill(255, 0, 0)  
 
 ## Práctica 01 
-Añadir colores a la práctica 00
+Añadir colores a la práctica 00  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica01)
