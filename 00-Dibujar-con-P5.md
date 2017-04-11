@@ -34,8 +34,12 @@ function draw () {
 ## Color
 Notaciones más comunes en programación para colores:
 * HEX Hexadecimal. Ej:  #0f1ad8
-* RGB por red, green, blue (rojo, verde, azul). Máximo de cada es 255. Ej: rgb(15, 26, 216)
+* RGB por red, green, blue (rojo, verde, azul). De 0 a 255. Ej: rgb(15, 26, 216)
 * HSL por hue, saturation, lightness (matiz, saturación, luminosidad). Ej: hsl(237°, 87%, 45%)
+
+Herramientas para gestionar los colores
+* [Color Picker de google (sencillo)](https://www.google.es/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#safe=off&q=colorpicker)
+* [Color Picker de Mozilla Developer](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Colors/Color_picker_tool)
 
 
 
