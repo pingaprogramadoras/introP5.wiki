@@ -3,5 +3,5 @@
 [Introducción](https://github.com/pingaprogramadoras/introP5/wiki/Introducci%C3%B3n)
 
 ### Currículo
-* [Dibujar con P5]()
+* [Dibujar con P5](https://github.com/pingaprogramadoras/introP5/wiki/Dibujar-con-P5)
 * [Variables y tipos de datos]()
