@@ -1,1 +1,1 @@
-### Taller de introducción a la programación con P5.js
+![](https://github.com/pingaprogramadoras/introP5/blob/master/images/footer.png)
