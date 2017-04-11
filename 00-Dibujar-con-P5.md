@@ -16,8 +16,8 @@ function draw () {
 ## Funciones básicas
 [P5 Reference](https://p5js.org/reference/)
 ### Setting
-[background()](https://p5js.org/reference/#/p5/background)
-[fill()](https://p5js.org/reference/#/p5/fill)
-[noFill()](https://p5js.org/reference/#/p5/noFill)
-[stroke()](https://p5js.org/reference/#/p5/stroke)
-[noStroke()](https://p5js.org/reference/#/p5/noStroke)
+[background()](https://p5js.org/reference/#/p5/background)  
+[fill()](https://p5js.org/reference/#/p5/fill)  
+[noFill()](https://p5js.org/reference/#/p5/noFill)  
+[stroke()](https://p5js.org/reference/#/p5/stroke)  
+[noStroke()](https://p5js.org/reference/#/p5/noStroke)  
