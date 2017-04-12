@@ -27,6 +27,12 @@ Primero necesitamos un lienzo y lo conseguimos con la siguiente función
 
 El orden de las sentencias es muy importante porque determina el orden en el que se dibujan las cosas
 
+### Imprimir en consola
+Herramienta fundamental para ayudarnos a encontrar errores.  
+[print()](https://p5js.org/reference/#/p5/print)  
+`print()` es una función de la librería P5.js y por lo tanto solo funciona dentro de setup() o draw().  
+También podemos usar la función propia de javascript `console.log()` en cualquier otra parte del código.  
+
 ## Práctica 00
 Dibujar distintas figuras en el canvas usando sólo `setup()`  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica00)
