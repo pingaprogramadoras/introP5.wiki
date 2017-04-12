@@ -36,7 +36,7 @@ Las sentencias condicionales permiten que el programa ejecute un bloque de códi
 ```javascript
 var x = 1;
 if (x > 0) {
-  // execute some code
+  // ejecuta este bloque de código
 }
 ```
 
@@ -45,9 +45,9 @@ if (x > 0) {
 ```javascript
 var x = 1;
 if (x > 0) {
-  // execute some code
+  // ejecuta este bloque de código
 } else {
-  // execute some other code
+  // ejecuta este otro bloque de código
 }
 ```
 
@@ -56,10 +56,10 @@ if (x > 0) {
 ```javascript
 var x = 1;
 if (x > 5) {
-  // execute some code
+  // ejecuta este bloque de código
 } else if (x < -5) {
-  // execute some other code
+  // ejecuta este otro bloque de código
 } else {
-  // execute some other other code
+  // ejecuta este otro bloque de código
 }
 ```
