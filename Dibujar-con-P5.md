@@ -64,3 +64,15 @@ Ejemplo para hacer un relleno en rojo: fill(255, 0, 0)
 ## Práctica 01 
 Añadir colores a la práctica 00  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica01)
+
+### Funciones variádicas
+Son funciones de [aridad](https://es.wikipedia.org/wiki/Aridad) indefinida, es decir, que toman un número variable de argumentos.  
+Veamos como ejemplo la función [fill()](https://p5js.org/reference/#/p5/fill).  
+En la documentación vemos que puede tomar un solo argumento, tres, o cuatro.  
+Esto se escribe así: `fill(v1,[v2],[v3],[a])`. Los corchetes indican que son argumentos opcionales.
+* Si le damos un solo argumento y es un número, estamos definiendo un gris donde 0 es negro, 255 es blanco, y cualquier número intermedio un gris.
+* Si le damos tres argumentos, estamos indicando la cantidad de Rojo, Verde y Azul que queremos mezclar.
+* Si le damos 4 argumentos, además del color, estamos indicando con el cuarto parámetro el grado de transparencia.
+
+
+
