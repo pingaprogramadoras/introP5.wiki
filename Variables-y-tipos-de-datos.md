@@ -25,3 +25,6 @@ Cuando declaras una variable fuera de una función, esta es llamada **variable g
 
 ### Práctica 02
 Declara algunas variables e imprímelas en consola. Prueba a declarar variables globales y variables locales.
+
+### Práctica 03
+Crea variables para almacenar colores y úsalas para colorear figuras
