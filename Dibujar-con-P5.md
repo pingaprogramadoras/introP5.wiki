@@ -29,7 +29,7 @@ El orden de las sentencias es muy importante porque determina el orden en el que
 
 ### Imprimir en consola
 Herramienta fundamental para ayudarnos a encontrar errores.  
-[print()](https://p5js.org/reference/#/p5/print) es una función de la librería P5.js y por lo tanto solo funciona dentro de setup() o draw().  
+[print()](https://p5js.org/reference/#/p5/print) es una función de la librería P5.js y por lo tanto solo funciona dentro de `setup()` o `draw()`.  
 También podemos usar la función propia de javascript `console.log()` en cualquier otra parte del código.  
 
 ## Práctica 00
