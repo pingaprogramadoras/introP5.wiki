@@ -41,7 +41,7 @@ Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `dr
 [Ejemplo-2](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04bis)  
 
 ### Práctica 05
-Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) o [mouseDragged()](https://p5js.org/reference/#/p5/mouseDragged)
+Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) o [mouseDragged()](https://p5js.org/reference/#/p5/mouseDragged)  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica05)
 
 ### Práctica 06
