@@ -9,3 +9,15 @@ Javascript define 6 tipos de datos primitivos:
 
 Y uno complejo:
 * **object** - objeto
+
+Según cómo los lenguajes de programación manejan los distintos tipos de datos se pueden dividir en:  
+* Dinámica o estáticamente tipados
+* Fuerte o débilmente tipados  
+Javascript es un lenguaje dinámica y débilmente tipado.
+
+## Variables
+Una variable almacena un dato en la memoria para poder usarlo más tarde. 
+Javascript tiene palabras reservadas que no se pueden usar para nombrar variables porque ya tienen una función asignada, como `if`, `new`, `case`, `class`, `return`, ...
+
+### Ámbito de una variable
+Cuando declaras una variable fuera de una función, esta es llamada variable global, porque esta disponible para cualquier otro código en el documento actual. Cuando declaras una variable dentro de una función, esta es llamada variable local, porque está disponible solo dentro de esa función.
