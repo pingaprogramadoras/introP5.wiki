@@ -41,3 +41,8 @@ Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `dr
 
 ### Práctica 05
 Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) o [mouseDragged()](https://p5js.org/reference/#/p5/mouseDragged)
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica05)
+
+### Práctica 06
+Usa una variable para mover un círculo horizontalmente en el lienzo.  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica06)
