@@ -14,7 +14,7 @@ Según cómo los lenguajes de programación manejan los distintos tipos de datos
 * Dinámica o estáticamente tipados
 * Fuerte o débilmente tipados  
 
-Javascript es un lenguaje dinámica y débilmente tipado.
+Javascript es un lenguaje dinámica y débilmente tipado. Esto significa que no tienes que especificar el tipo de dato de una variable cuando la declaras, y los tipos de datos son convertidos automáticamente de acuerdo a lo que se necesite en la ejecución del script. 
 
 ## Variables
 Una variable almacena un dato en la memoria para poder usarlo más tarde. 
