@@ -28,3 +28,38 @@ Las sentencias condicionales permiten que el programa ejecute un bloque de códi
 * `||` O lógico
 * `&&` Y lógico
 * `!` NO lógico
+
+# Condicionales
+
+**if**
+
+```javascript
+var x = 1;
+if (x > 0) {
+  // execute some code
+}
+```
+
+**if, else**
+
+```javascript
+var x = 1;
+if (x > 0) {
+  // execute some code
+} else {
+  // execute some other code
+}
+```
+
+**if, else if, else**
+
+```javascript
+var x = 1;
+if (x > 5) {
+  // execute some code
+} else if (x < -5) {
+  // execute some other code
+} else {
+  // execute some other other code
+}
+```
