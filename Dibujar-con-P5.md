@@ -48,11 +48,11 @@ Herramientas para gestionar los colores
 * [Color Theory (avanzado)](https://tallys.github.io/color-theory/#start)
 
 ### Funciones básicas para manejar colores
-[background() - color del fondo](https://p5js.org/reference/#/p5/background)  
+[background()](https://p5js.org/reference/#/p5/background) - color del fondo  
 [fill()](https://p5js.org/reference/#/p5/fill) - color de relleno    
 [noFill()](https://p5js.org/reference/#/p5/noFill) - sin relleno  
 [stroke()](https://p5js.org/reference/#/p5/stroke) - color del borde  
-[noStroke()](https://p5js.org/reference/#/p5/noStroke) - sin borde 
+[noStroke()](https://p5js.org/reference/#/p5/noStroke) - sin borde  
 [color()](https://p5js.org/reference/#/p5/color) - para crear un color  
 
 En el taller vamos a usar fundamentalmente RGB. RGB consigue el color que queremos mezclando cierta cantidad de rojo, de verde y de azul.
