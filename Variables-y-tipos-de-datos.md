@@ -23,5 +23,5 @@ Javascript tiene palabras reservadas que no se pueden usar para nombrar variable
 ### Ámbito de una variable
 Cuando declaras una variable fuera de una función, esta es llamada **variable global**, porque esta disponible para cualquier otro código en el documento actual. Cuando declaras una variable dentro de una función, esta es llamada **variable local**, porque está disponible solo dentro de esa función.
 
-### Práctica 03
+### Práctica 02
 Declara algunas variables e imprímelas en consola. Prueba a declarar variables globales y variables locales.
