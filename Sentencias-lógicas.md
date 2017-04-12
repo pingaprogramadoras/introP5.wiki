@@ -1,28 +1,30 @@
 Las sentencias condicionales permiten que el programa ejecute un bloque de código dependiendo del resultado de una expresión que use operadores relacionales o operadores lógicos.
 
-# Operators
+# Tipos de operadores
 
-### Assignment
+### Asignación
 * `=`
 
-### Mathematical
-* `+` addition
-* `-` subtraction
-* `*` multiplication
-* `/` division
-* `%` modulo
-* `++` add one shorthand
-* `--` subtract one shorthand
+### Matemáticos
+* `+` suma
+* `-` resta
+* `*` multiplicación
+* `/` división
+* `%` módulo
+* `++` sumar uno abreviado
+* `--` restar uno abreviado
 
-### Relational
-* `>=` greater than or equal to
-* `<=` less than or equal to
-* `==` equality 
-* `!=` inequality 
-* `===` equality with type checking 
-* `!==` inequality with type checking 
+### Relacionales
+* `>` mayor que
+* `<` menor que
+* `>=` mayor o igual que
+* `<=` menor o igual que
+* `==` igualdad 
+* `!=` desigualdad 
+* `===` igualdad con chequeo de tipo 
+* `!==` desigualdad con chequeo de tipo
 
-### Logical
-* `||` logical OR
-* `&&` logical AND
-* `!` logical NOT
+### Lógicos
+* `||` O lógico
+* `&&` Y lógico
+* `!` NO lógico
