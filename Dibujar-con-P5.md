@@ -36,11 +36,12 @@ También podemos usar la función propia de javascript `console.log()` en cualqu
 Dibujar distintas figuras en el canvas usando sólo `setup()`  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica00)
 
-## Color
+## [Colores en la web](https://es.wikipedia.org/wiki/Colores_web)
 Notaciones más comunes en programación para colores:
 * **HEX** Hexadecimal. Ej:  #0f1ad8
 * **RGB** red, green, blue (rojo, verde, azul). Ej: rgb(15, 26, 216)
-* **HSL** hue, saturation, lightness (matiz, saturación, luminosidad). Ej: hsl(237°, 87%, 45%) 
+* **HSL** hue, saturation, lightness (matiz, saturación, luminosidad). Ej: hsl(237°, 87%, 45%)
+* Colores estándar. Ej: 'red', 'blue', 'coral', 'aquamarine', 'steelblue', etc. 
 
 Herramientas para gestionar los colores
 * [Color Picker de google (sencillo)](https://www.google.es/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#safe=off&q=colorpicker)
