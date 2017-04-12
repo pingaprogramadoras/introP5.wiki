@@ -49,10 +49,11 @@ Herramientas para gestionar los colores
 
 ### Funciones básicas para manejar colores
 [background() - color del fondo](https://p5js.org/reference/#/p5/background)  
-[fill() - color de relleno](https://p5js.org/reference/#/p5/fill)  
-[noFill() - sin relleno](https://p5js.org/reference/#/p5/noFill)  
-[stroke() - color del borde](https://p5js.org/reference/#/p5/stroke)  
-[noStroke() - sin borde](https://p5js.org/reference/#/p5/noStroke) 
+[fill()](https://p5js.org/reference/#/p5/fill) - color de relleno    
+[noFill()](https://p5js.org/reference/#/p5/noFill) - sin relleno  
+[stroke()](https://p5js.org/reference/#/p5/stroke) - color del borde  
+[noStroke()](https://p5js.org/reference/#/p5/noStroke) - sin borde 
+[color()](https://p5js.org/reference/#/p5/color) - para crear un color  
 
 En el taller vamos a usar fundamentalmente RGB. RGB consigue el color que queremos mezclando cierta cantidad de rojo, de verde y de azul.
 ![RGB](https://github.com/pingaprogramadoras/introP5/blob/master/images/rgb-peq.png)  
