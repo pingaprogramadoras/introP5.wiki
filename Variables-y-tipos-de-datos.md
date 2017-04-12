@@ -37,7 +37,8 @@ Crea variables para almacenar colores y úsalas para colorear figuras.
 
 ### Práctica 04
 Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `draw()'. Prueba a cambiar `background()' de `setup()` a `draw()` para ver qué efecto tiene en cada caso.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04)
+[Ejemplo-1](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04)  
+[Ejemplo-2](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04bis)  
 
 ### Práctica 05
 Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) o [mouseDragged()](https://p5js.org/reference/#/p5/mouseDragged)
