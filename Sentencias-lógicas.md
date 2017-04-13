@@ -65,5 +65,5 @@ if (x > 5) {
 ```
 
 ### Práctica 07
-Haz que el círculo de la práctica 06 se mueva horizontalmente en sentido contrario al llegar al borde de la pantalla.
+Si el ratón está de en la parte izquierda del lienzo dibuja un círculo, si está en la parte derecha, dibuja un cuadrado.
 
