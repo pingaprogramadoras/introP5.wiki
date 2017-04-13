@@ -77,5 +77,6 @@ Haz que el círculo de la práctica 06 no se salga del lienzo y vuelva cuando ll
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)  
 
 ### Práctica 10
-Añade una variable booleana a la práctica 08 para cambiar el color del fondo cuando el ratón pase por encima del cuadrado.    
+Prueba a usar la variable de P5 [mouseIsPressed](https://p5js.org/reference/#/p5/mouseIsPressed) para cambiar el color del fondo en la práctica 08 cuando el ratón pase por encima del cuadrado.  
+Una vez lo hayas hecho, prueba a hacerlo usando una variable booleana creada por ti.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica10)
