@@ -30,6 +30,7 @@ Las sentencias condicionales permiten que el programa ejecute un bloque de códi
 * `!` NO lógico
 
 Tabla de ejemplo de operadores lógicos o booleanos  
+
 | x     | y     | x && y | x \|\| y | !x | !y |
 | ----- | ----- | ------ | ------- | ---- | ---- |
 | true  | true  | true  | true  | false | false |
