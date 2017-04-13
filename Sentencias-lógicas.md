@@ -74,5 +74,8 @@ Dibuja un cuadrado. Usando operadores relacionales y lógicos, haz que cuando pa
 
 ### Práctica 09
 Haz que el círculo de la práctica 06 no se salga del lienzo y vuelva cuando llegue al borde del mismo.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)  
 
+### Práctica 10
+Añade una variable booleana a la práctica 08 para cambiar el color del fondo cuando el ratón pase por encima del cuadrado.    
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica10)
