@@ -66,5 +66,9 @@ if (x > 5) {
 
 ### Práctica 07
 Si el ratón está de en la parte izquierda del lienzo dibuja un círculo, si está en la parte derecha, dibuja un cuadrado.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica07)
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica07)  
+
+### Práctica 08
+Dibuja un cuadrado. Usando condicionales, haz que cuando pase el ratón por encima cambie de color.  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica08)  
 
