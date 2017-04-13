@@ -73,6 +73,6 @@ Dibuja un cuadrado. Usando operadores relacionales y lógicos, haz que cuando pa
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica08)  
 
 ### Práctica 09
-Haz que el círculo de la práctica 06 no se salga del liezo y vuelva cuando llegue al borde del mismo.  
+Haz que el círculo de la práctica 06 no se salga del lienzo y vuelva cuando llegue al borde del mismo.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)
 
