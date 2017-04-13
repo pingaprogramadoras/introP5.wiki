@@ -69,7 +69,7 @@ Si el ratón está de en la parte izquierda del lienzo dibuja un círculo, si es
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica07)  
 
 ### Práctica 08
-Dibuja un cuadrado. Usando condicionales, haz que cuando pase el ratón por encima cambie de color.  
+Dibuja un cuadrado. Usando operadores relacionales y lógicos, haz que cuando pase el ratón por encima cambie de color.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica08)  
 
 ### Práctica 09
