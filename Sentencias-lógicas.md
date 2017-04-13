@@ -63,3 +63,7 @@ if (x > 5) {
   // ejecuta este otro bloque de código
 }
 ```
+
+### Práctica 07
+Haz que el círculo de la práctica 06 se mueva horizontalmente en sentido contrario al llegar al borde de la pantalla.
+
