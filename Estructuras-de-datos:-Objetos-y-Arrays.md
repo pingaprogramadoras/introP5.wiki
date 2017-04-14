@@ -15,7 +15,10 @@ Podemos acceder a los elementos de un array a través de su índice. **El índic
 ```javascript
 var edades = [18, 35, 7, 47, 39];
 console.log(edades[0]) // imprime en consola 18
+console.log(edades[2]) // imprime en consola 7
 ```
+En programación es muy habitual empezar a contar en `0`. Por lo tanto, si quiero por ejemplo el **quinto** elemento de un array, tengo que pedirle el elemento con índice **4**. 
+
 
 You can place or access items in the array by index, the first item in an array has index 0.
 
