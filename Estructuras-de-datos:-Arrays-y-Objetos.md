@@ -99,3 +99,7 @@ console.log(alicia.colorFavorito); // imprime en consola 'turquesa'
 alicia.edad = 31;
 alicia.tieneAmigos = true;
 ```
+
+### Práctica 13
+Define un objeto o varios con distintas propiedades tales como posX, posY, diámetro, lado, etc. y accede a ellas para dibujar formas en el lienzo.   
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica13)
