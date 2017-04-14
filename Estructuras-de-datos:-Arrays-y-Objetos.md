@@ -63,8 +63,10 @@ var array = [2, 5, 9];
 var index = array.indexOf(2); // 0
 index = array.indexOf(7); // -1
 ```
-### Práctica 12
 
+### Práctica 12
+Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejemplo, el diámetro de un círculo, su color... Puedes usar la función [mousePressed]()  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica12)
 
 ## Objetos
 
