@@ -9,4 +9,3 @@
 [5. Loops e iteraciones](https://github.com/pingaprogramadoras/introP5/wiki/Loops-e-iteraciones)  
 
 
-![](https://github.com/pingaprogramadoras/introP5/blob/master/images/footer.png)
