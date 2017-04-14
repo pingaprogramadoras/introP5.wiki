@@ -70,7 +70,18 @@ Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejem
 
 ## Objetos
 
-
-
-
-
+Un Object en javascript es como un contenedor de propiedades. Es un conjunto de parejas de nombre de propiedades y valores.  
+```javascript
+var Alicia = {
+  nombre: 'Alicia',
+  edad: 30,
+  altura: 1.65,
+  colorFaforito: 'turquesa',
+  padres: {
+    madre: 'Rosa',
+    padre: 'Manolo'
+  },
+  tieneGato: true
+}
+```
+Alicia es un objeto que tiene la propiedad `nombre` con un valor asociado, la cadena de texto 'Alicia'. Tiene otra propiedad 'edad' con el número `30`asociada a ella. Las propiedades pueden estar asociadas a datos primitivos (strings, números, booleanos...) o a otros objetos. 
