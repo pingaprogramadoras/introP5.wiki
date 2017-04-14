@@ -9,7 +9,9 @@ while (x < 10) {
 }
 ```
 
-### Práctica 14
+### Práctica 15
+Define un objeto o varios con distintas propiedades tales como posX, posY, diámetro, lado, etc. y accede a ellas para dibujar formas en el lienzo.   
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
 
 
 ## for ... loop
