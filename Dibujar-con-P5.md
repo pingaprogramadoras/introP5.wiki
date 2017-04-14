@@ -5,7 +5,7 @@ Puedes encontrar toda la documentación de P5.js aquí: [P5 Reference](https://p
 rect() es una función y toma 4 argumentos (4 números)
 
 ## setup() y draw()
-```
+```javascript
 function setup () {
   // cosas que queremos que ocurran una sola vez al iniciarse el programa
 }
