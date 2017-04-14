@@ -1,3 +1,4 @@
+> Puedes encontrar toda la documentación de P5.js aquí: [P5 Reference](https://p5js.org/reference/)
 Las sentencias condicionales permiten que el programa ejecute un bloque de código dependiendo del resultado de una expresión que use operadores relacionales o operadores lógicos.
 
 # Tipos de operadores
@@ -45,7 +46,7 @@ Las sentencias condicionales permiten que el programa ejecute un bloque de códi
 ```javascript
 var x = 1;
 if (x > 0) {
-  // ejecuta este bloque de código
+  // si x es mayor que 0, ejecuta este bloque de código
 }
 ```
 
@@ -54,9 +55,9 @@ if (x > 0) {
 ```javascript
 var x = 1;
 if (x > 0) {
-  // ejecuta este bloque de código
+  // si x es mayor que 0, ejecuta este bloque de código
 } else {
-  // ejecuta este otro bloque de código
+  // si lo anterior no se cumple, ejecuta este otro bloque de código
 }
 ```
 
@@ -65,11 +66,11 @@ if (x > 0) {
 ```javascript
 var x = 1;
 if (x > 5) {
-  // ejecuta este bloque de código
+  // si x es mayor que 5, ejecuta este bloque de código
 } else if (x < -5) {
-  // ejecuta este otro bloque de código
+  // si x es menor que -5, ejecuta este otro bloque de código
 } else {
-  // ejecuta este otro bloque de código
+  // si nada de lo anterior se cumple, ejecuta este otro bloque de código
 }
 ```
 
