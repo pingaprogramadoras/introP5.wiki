@@ -7,3 +7,6 @@
 [3. Sentencias Lógicas](https://github.com/pingaprogramadoras/introP5/wiki/Sentencias-l%C3%B3gicas)  
 [4. Estructuras de datos: Arrays y Objetos](https://github.com/pingaprogramadoras/introP5/wiki/Estructuras-de-datos:-Arrays-y-Objetos)  
 [5. Loops e iteraciones](https://github.com/pingaprogramadoras/introP5/wiki/Loops-e-iteraciones)  
+
+
+![](https://github.com/pingaprogramadoras/introP5/blob/master/images/footer.png)
