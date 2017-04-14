@@ -9,9 +9,22 @@ while (x < 10) {
 }
 ```
 
-### Práctica 15
-Define un objeto o varios con distintas propiedades tales como posX, posY, diámetro, lado, etc. y accede a ellas para dibujar formas en el lienzo.   
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
-
+### Práctica 14
+Usa un `while` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica14)
 
 ## for ... loop
+Ya que es esta estructura (crear una variable, comprobar que su valor e incrementarlo en una cierta cantidad) se repite constantemente en programación, existe una forma que agrupa en un solo paso los tres pasos anteriores, el `for` loop. El siguiente código se puede leer como:
+1. crea la variable `x` y asígnale el valor 0
+2. mientras que x sea menor que 10, haz lo siguiente
+3. incrementa el valor de x en 1 al final de cada iteración
+
+```javascript
+for (var x = 0; x < 10; x++) {
+  console.log(x);
+}
+```
+
+### Práctica 15
+Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
