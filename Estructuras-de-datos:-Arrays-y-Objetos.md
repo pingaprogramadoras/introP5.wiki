@@ -21,7 +21,7 @@ console.log(edades[2]); // imprime en consola 7
 ```
 En programación es muy habitual empezar a contar en `0`. Por lo tanto, si quiero por ejemplo el **quinto** elemento de un array, tengo que pedirle el elemento con índice **4**. 
 
-### Modificar (o añadir) un elemento del array
+### Modificar \(o añadir\) un elemento del array
 
 Podemos modificar un elemento del array asignándole un valor de la siguiente forma. (Esto nos permite también añadir valores al array, pero existe otro método que vamos a ver a continuación.)
 ```javascript
