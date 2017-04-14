@@ -1,1 +1,0 @@
-![](https://github.com/pingaprogramadoras/introP5/blob/master/images/footer.png)
