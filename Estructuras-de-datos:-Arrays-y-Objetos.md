@@ -65,7 +65,7 @@ index = array.indexOf(7); // -1
 ```
 
 ### Práctica 12
-Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejemplo, el diámetro de un círculo, su color... Puedes usar la función [mousePressed]()  
+Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejemplo, el diámetro de un círculo, su color... Si quieres puedes usar la función [mousePressed]() para iterar por el array cada vez que hagas click con el ratón.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica12)
 
 ## Objetos
