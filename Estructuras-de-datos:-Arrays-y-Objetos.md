@@ -12,50 +12,31 @@ var frutas = ['pera', 'plátano', 'naranja'] // array de strings
 var misc = ['calabaza', 4, true, 39.2, -3]; // un array puede contener distintos tipos de datos
 var misc2 = [edades, frutas, 'Pedro', 'Juana']; // los elementos de un array pueden ser otros arrays u objetos
 ```
-
-Podemos acceder a los elementos de un array a través de su índice. **El índice del primer elemento es el 0.**   
+### Acceder a un elemento del array
+Podemos acceder a los elementos de un array a través de su índice. **El índice del primer elemento es el 0.** 
 ```javascript
 var edades = [18, 35, 7, 47, 39];
-console.log(edades[0]) // imprime en consola 18
-console.log(edades[2]) // imprime en consola 7
+console.log(edades[0]); // imprime en consola 18
+console.log(edades[2]); // imprime en consola 7
 ```
 En programación es muy habitual empezar a contar en `0`. Por lo tanto, si quiero por ejemplo el **quinto** elemento de un array, tengo que pedirle el elemento con índice **4**. 
 
+### Modificar (o añadir) un elemento del array
 
-You can place or access items in the array by index, the first item in an array has index 0.
-
+Podemos modificar un elemento del array asignándole un valor de la siguiente forma. (Esto nos permite también añadir valores al array, pero existe otro método que vamos a ver a continuación.)
 ```javascript
-var arr = [];
-arr[0] = "moss";
-arr[1] = "sludge";
-arr[2] = "mold";
-console.log(arr); // ["moss", "sludge", "mold"]
-console.log(arr[1]); // "sludge"
+var numeros = [1, 2, 3, 4, 5];
+numeros[2] = 7;
+console.log(numeros); // imprime en consola [ 1, 2, 7, 4, 5 ]
 ```
-
-You can use a for loop to iterate over an array.
-
-```javascript
-var arr = ["mushrooms", "cheerios", "sparkling water"];
-for (var i=0; i<3; i++) {
-  arr[i] = "I love "+arr[i];
-}
-console.log(arr); // ["I love mushrooms", "I love cheerios", "I love sparking water"]
-```
-
-Like strings, arrays have some built-in convenience properties and methods. You can see them all in the [MDN array reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Methods), a few of the common ones follow.
+El array posee una serie de propiedades y métodos que vienen incorporados y que son muy útiles. 
 
 **length**
-
-Gives the length (number of items) of the array. This can be useful for iterating over arrays.
+Nos da la longitud (número de elementos) del array. 
 
 ```javascript
-var arr = [3, 5, 19];
-for (var i=0; i<arr.length; i++) {
-  arr[i] *= 2;
-}
-console.log(arr.length); // 3
-console.log(arr); // [6, 10, 38]
+var numeros = [3, 5, 19];
+console.log(numeros.length); // 3
 ```
 
 **push()**
