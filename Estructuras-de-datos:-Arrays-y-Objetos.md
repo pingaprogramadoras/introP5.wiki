@@ -86,8 +86,16 @@ var alicia = {
 ```
 `alicia` es un objeto que tiene la propiedad `nombre` con un valor asociado a ella, la cadena de texto 'Alicia'. Tiene otra propiedad 'edad' con el número `30` asociada a ella. Las propiedades pueden estar asociadas a datos primitivos (strings, números, booleanos...) o a otros objetos. 
 
-Para acceder a las propiedades de los objetos usamos *dot syntax*.  
+#### Acceder a un elemento de un objeto
+
+Para acceder al valor asociado a una propiedad de un objeto usamos *dot syntax*.  
 ```javascript
 console.log(alicia.edad); // imprime en consola 30
 console.log(alicia.colorFavorito); // imprime en consola 'turquesa'
+```
+### Modificar o añadir una propiedad de un objeto
+
+```javascript
+alicia.edad = 31;
+alicia.tieneAmigos = true;
 ```
