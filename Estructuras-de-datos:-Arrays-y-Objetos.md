@@ -93,7 +93,7 @@ Para acceder al valor asociado a una propiedad de un objeto usamos *dot syntax*.
 console.log(alicia.edad); // imprime en consola 30
 console.log(alicia.colorFavorito); // imprime en consola 'turquesa'
 ```
-### Modificar o añadir una propiedad de un objeto
+#### Modificar o añadir una propiedad de un objeto
 
 ```javascript
 alicia.edad = 31;
