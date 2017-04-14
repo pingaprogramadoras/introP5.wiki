@@ -1,7 +1,7 @@
 Una estructura de datos es una colección de datos. Los datos se pueden organizar de diferentes maneras en una colección, dando lugar a diferentes estructuras de datos. 
 
 ## Arrays
-Un array nos permite almacenar múltiples datos en una sola variable. Su característica principal es que los datos están ordenados. A cada elemento en un array se le asigna un índice. El índice del primer elemento es el 0.
+Un array nos permite almacenar múltiples datos en una sola variable. Su característica principal es que los datos están ordenados. A cada elemento en un array se le asigna un índice.  
 Para crear un array usamos corchetes y separamos sus elementos con comas:  
 ```javascript
 var miArray = []; // Array vacío
@@ -11,7 +11,11 @@ var misc = ['calabaza', 4, true, 39.2, -3]; // un array puede contener distintos
 var misc2 = [edades, frutas, 'Pedro', 'Juana']; // los elementos de un array pueden ser otros arrays u objetos
 ```
 
-
+Podemos acceder a los elementos de un array a través de su índice. **El índice del primer elemento es el 0.**   
+```javascript
+var edades = [18, 35, 7, 47, 39];
+console.log(edades[0]) // imprime en consola 18
+```
 
 You can place or access items in the array by index, the first item in an array has index 0.
 
