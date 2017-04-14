@@ -72,11 +72,11 @@ Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejem
 
 Un Object en javascript es como un contenedor de propiedades. Es un conjunto de parejas de nombre de propiedades y valores.  
 ```javascript
-var Alicia = {
+var alicia = {
   nombre: 'Alicia',
   edad: 30,
   altura: 1.65,
-  colorFaforito: 'turquesa',
+  colorFavorito: 'turquesa',
   padres: {
     madre: 'Rosa',
     padre: 'Manolo'
@@ -84,4 +84,10 @@ var Alicia = {
   tieneGato: true
 }
 ```
-Alicia es un objeto que tiene la propiedad `nombre` con un valor asociado, la cadena de texto 'Alicia'. Tiene otra propiedad 'edad' con el número `30`asociada a ella. Las propiedades pueden estar asociadas a datos primitivos (strings, números, booleanos...) o a otros objetos. 
+`alicia` es un objeto que tiene la propiedad `nombre` con un valor asociado a ella, la cadena de texto 'Alicia'. Tiene otra propiedad 'edad' con el número `30` asociada a ella. Las propiedades pueden estar asociadas a datos primitivos (strings, números, booleanos...) o a otros objetos. 
+
+Para acceder a las propiedades de los objetos usamos *dot syntax*.  
+```javascript
+console.log(alicia.edad); // imprime en consola 30
+console.log(alicia.colorFavorito); // imprime en consola 'turquesa'
+```
