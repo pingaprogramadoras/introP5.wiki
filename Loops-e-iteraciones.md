@@ -12,8 +12,9 @@ while (x < 10) {
 ```
 
 ### Práctica 15
-Usa un `while` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
+Usa un `while` loop para dibujar el mismo elemento repetidas veces en el lienzo.    
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica15/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica15) 
 
 ## for ... loop
 Ya que es esta estructura (crear una variable, comprobar que su valor e incrementarlo en una cierta cantidad) se repite constantemente en programación, existe una forma que agrupa en un solo paso los tres pasos anteriores, el `for` loop. El siguiente código se puede leer como:
@@ -29,13 +30,15 @@ for (var x = 0; x < 10; x++) {
 
 ### Práctica 16
 Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica16)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica16/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica16)
   
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica16/myCanvas.jpg" width="250">
 
 ### Práctica 17
 Usa un `for` loop para mover el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica17)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica17/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica17)
 
 [[https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica17/lluviabolas.gif]]
 
@@ -50,5 +53,6 @@ for (var x = 0; x < 10; x++) {
 ```
 
 ### Práctica 18
-Usa `for` loops anidados para dibujar una matriz de elementos.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica18)
+Usa `for` loops anidados para dibujar una matriz de elementos.   
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica18/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica18)  
