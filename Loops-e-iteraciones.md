@@ -38,7 +38,7 @@ Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.
 ```javascript
 for (var x = 0; x < 10; x++) {
   for (var y = 0; y < 10; y++) {
-    console.log(x, y);
+    console.log(x + ' , ' + y);
   }
 }
 ```
