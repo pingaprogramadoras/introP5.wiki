@@ -33,14 +33,14 @@ Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica16/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica16)
   
-<img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica16/myCanvas.jpg" width="250">
+<img src="https://github.com/pingaprogramadoras/introP5/blob/master/docs/practica16/myCanvas.jpg" width="250">
 
 ### Práctica 17
 Usa un `for` loop para mover el mismo elemento repetidas veces en el lienzo.     
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica17/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica17)
 
-[[https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica17/lluviabolas.gif]]
+[[https://github.com/pingaprogramadoras/introP5/blob/master/docs/practica17/lluviabolas.gif]]
 
 ### Loops anidados
 
