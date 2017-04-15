@@ -72,6 +72,8 @@ Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejem
 Usa un array para encapsular los argumentos de un color. Si quieres puedes usar la función [random()](https://p5js.org/reference/#/p5/random) para obtener diferentes valores en cada iteración del `draw()` loop. Usa [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas) para guardar los resultados de tu sketch en una imagen.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica13)
 
+<img src='https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica13/myCanvas.jpg' width='600'/>
+
 ## Objetos
 
 Un Object en javascript es como un contenedor de propiedades. Es un conjunto de parejas de nombre de propiedades y valores.  
