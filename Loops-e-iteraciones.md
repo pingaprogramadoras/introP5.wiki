@@ -9,9 +9,9 @@ while (x < 10) {
 }
 ```
 
-### Práctica 14
+### Práctica 15
 Usa un `while` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica14)
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
 
 ## for ... loop
 Ya que es esta estructura (crear una variable, comprobar que su valor e incrementarlo en una cierta cantidad) se repite constantemente en programación, existe una forma que agrupa en un solo paso los tres pasos anteriores, el `for` loop. El siguiente código se puede leer como:
