@@ -77,21 +77,26 @@ if (x > 5) {
 
 ### Práctica 07
 Si el ratón está de en la parte izquierda del lienzo dibuja un círculo, si está en la parte derecha, dibuja un cuadrado.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica07)  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica07/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica07)
 
 ### Práctica 08
 Dibuja un cuadrado. Usando operadores relacionales y lógicos, haz que cuando pase el ratón por encima cambie de color.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica08)  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica08/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica08)
 
 ### Práctica 09
 Haz que el círculo de la práctica 06 no se salga del lienzo y vuelva cuando llegue al borde del mismo.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica09/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica09)  
 ![](https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica09/bouncingball.gif)
 
 ### Práctica 10
-Prueba a usar la variable de P5 [mouseIsPressed](https://p5js.org/reference/#/p5/mouseIsPressed) para cambiar el color del fondo en la práctica 08 cuando el ratón haga click encima del cuadrado.    
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica10)
+Prueba a usar la variable de P5 [mouseIsPressed](https://p5js.org/reference/#/p5/mouseIsPressed) para cambiar el color del fondo en la práctica 08 cuando el ratón haga click encima del cuadrado.  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica10/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica10)
 
 ### Práctica 11
 Prueba a usar una variable booleana creada por ti, para cambiar el color del fondo en la práctica 08 cuando el ratón pase por encima del cuadrado.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica11)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica11/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica11)
