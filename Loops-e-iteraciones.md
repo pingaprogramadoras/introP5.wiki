@@ -32,3 +32,13 @@ Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica16)
   
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica16/myCanvas.jpg" width="250">
+
+### Loops anidados
+
+```javascript
+for (var x = 0; x < 10; x++) {
+  for (var y = 0; y < 10; y++) {
+    console.log(x, y);
+  }
+}
+```
