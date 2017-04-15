@@ -13,11 +13,11 @@
 #### Canal de Youtube the Free Code Camp
 [Javascript Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
 
-### Intro to creative programming
+#### Intro to creative programming
 Currículo de la Rhode Island School of Design para aprender procesing.js
 [Ejemplos](http://risd-creative-programming.github.io/fa13-introtocreativeprogramming/examples.html)
 
-### Cursos fundamentos en CodeAcademy
+#### Cursos fundamentos en CodeAcademy
 Code Academy tiene cursos gratuitos sobre Web Fundamentals y Javascript. Son cursos para aprender lo básico desde 0.  
 [HTML y CSS](https://www.codecademy.com/es/learn/learn-html-css)  
 [Javascript](https://www.codecademy.com/learn/javascript)
