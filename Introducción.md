@@ -14,7 +14,7 @@
 [Javascript Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5)
 
 #### Intro to creative programming
-Currículo de la Rhode Island School of Design para aprender procesing.js
+Currículo de la Rhode Island School of Design para aprender procesing.js  
 [Ejemplos](http://risd-creative-programming.github.io/fa13-introtocreativeprogramming/examples.html)
 
 #### Cursos fundamentos en CodeAcademy
