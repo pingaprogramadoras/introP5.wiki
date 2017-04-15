@@ -26,11 +26,13 @@ Cuando declaras una variable fuera de una función, esta es llamada **variable g
 
 ### Práctica 02
 Declara algunas variables e imprímelas en consola. Prueba a declarar variables globales y variables locales.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica02)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica02/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica02)
 
 ### Práctica 03
 Crea variables para almacenar colores y úsalas para colorear figuras.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica03)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica03/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica03)
 
 ### mouseX y mouseY
 [mouseX](https://p5js.org/reference/#/p5/mouseX) es una variable que viene definida por P5 que almacena la posición horizontal del ratón en cada momento.  
@@ -38,16 +40,21 @@ Crea variables para almacenar colores y úsalas para colorear figuras.
 
 ### Práctica 04
 Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `draw()'. Prueba a cambiar `background()' de `setup()` a `draw()` para ver qué efecto tiene en cada caso.  
-[Ejemplo-1](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04)  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica04/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica04)
+
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica04/myCanvas.jpg" width="250"/>
- 
-[Ejemplo-2](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04bis)  
+
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica04bis/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica04bis)   
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica04bis/myCanvas.jpg" width="250"/>
 
 ### Práctica 05
 Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) o [mouseDragged()](https://p5js.org/reference/#/p5/mouseDragged)  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica05)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica05/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica05)
 
 ### Práctica 06
 Usa una variable para mover un círculo horizontalmente en el lienzo.  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica06)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica06/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica06)
