@@ -74,7 +74,7 @@ Usa un array para encapsular los argumentos de un color. Si quieres puedes usar 
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica13/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica13)
 
-<img src='https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica13/myCanvas.jpg' width='600'/>
+<img src='https://github.com/pingaprogramadoras/introP5/blob/master/docs/practica13/myCanvas.jpg' width='600'/>
 
 ## Objetos
 
