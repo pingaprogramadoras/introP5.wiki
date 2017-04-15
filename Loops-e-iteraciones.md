@@ -29,5 +29,6 @@ for (var x = 0; x < 10; x++) {
 
 ### Práctica 16
 Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica16)  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica16)
+  
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica16/myCanvas.jpg" width="250">
