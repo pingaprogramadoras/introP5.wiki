@@ -34,7 +34,8 @@ También podemos usar la función propia de javascript `console.log()` en cualqu
 
 ## Práctica 00
 Dibujar distintas figuras en el canvas usando sólo `setup()`  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica00)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica00/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica00)
 
 ## [Colores en la web](https://es.wikipedia.org/wiki/Colores_web)
 Notaciones más comunes en programación para colores:
@@ -64,7 +65,8 @@ Ejemplo para hacer un relleno en rojo: fill(255, 0, 0)
 
 ## Práctica 01 
 Añadir colores a la práctica 00  
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica01)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica01/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica01)
 
 ### Funciones variádicas
 Son funciones de [aridad](https://es.wikipedia.org/wiki/Aridad) indefinida, es decir, que toman un número variable de argumentos.  
