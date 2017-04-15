@@ -40,7 +40,7 @@ Crea variables para almacenar colores y úsalas para colorear figuras.
 Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `draw()'. Prueba a cambiar `background()' de `setup()` a `draw()` para ver qué efecto tiene en cada caso.  
 [Ejemplo-1](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04) 
 
-![](https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica04/myCanvas.jpg)
+<img src="https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica04/myCanvas.jpg" width="150"/>
  
 [Ejemplo-2](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica04bis)  
 
