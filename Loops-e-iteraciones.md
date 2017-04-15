@@ -1,3 +1,5 @@
+> Puedes encontrar toda la documentación de P5.js aquí: [P5 Reference](https://p5js.org/reference/)
+
 ## while ... loop
 Igual que con `if ... else`, un while loop necesita una expresión booleana que evalúe como verdadera para poder ejecutar las instrucciones contenidas en el bloque de código entre las llaves. La diferencia es que las instrucciones continúan ejecutándose hasta que la expresión booleana evalúa como falsa. Hay que tener cuidado de no entrar en bucles infinitos!
 
@@ -25,6 +27,6 @@ for (var x = 0; x < 10; x++) {
 }
 ```
 
-### Práctica 15
+### Práctica 16
 Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.     
-[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica15)
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica16)
