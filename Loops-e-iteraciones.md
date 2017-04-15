@@ -37,6 +37,8 @@ Usa un `for` loop para dibujar el mismo elemento repetidas veces en el lienzo.
 Usa un `for` loop para mover el mismo elemento repetidas veces en el lienzo.     
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica17)
 
+[[https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica17/lluviabolas.gif]]
+
 ### Loops anidados
 
 ```javascript
