@@ -48,3 +48,7 @@ for (var x = 0; x < 10; x++) {
   }
 }
 ```
+
+### Práctica 18
+Usa `for` loops anidados para dibujar una matriz de elementos.     
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica18)
