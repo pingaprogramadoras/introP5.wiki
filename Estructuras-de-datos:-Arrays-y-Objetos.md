@@ -65,8 +65,12 @@ index = array.indexOf(7); // -1
 ```
 
 ### Práctica 12
-Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejemplo, el diámetro de un círculo, su color... Si quieres puedes usar la función [mousePressed]() para iterar por el array cada vez que hagas click con el ratón.  
+Usa uno o varios arrays para cambiar las propiedades de algunas formas. Por ejemplo, el diámetro de un círculo, su color... Si quieres puedes usar la función [mousePressed()](https://p5js.org/reference/#/p5/mousePressed) para iterar por el array cada vez que hagas click con el ratón.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica12)
+
+### Práctica 13
+Usa un array para encapsular los argumentos de un color. Si quieres puedes usar la función [random()](https://p5js.org/reference/#/p5/random) para obtener diferentes valores en cada iteración del `draw()` loop. Usa [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas) para guardar los resultados de tu sketch en una imagen.  
+[Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica13)
 
 ## Objetos
 
