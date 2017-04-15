@@ -86,8 +86,7 @@ Dibuja un cuadrado. Usando operadores relacionales y lógicos, haz que cuando pa
 ### Práctica 09
 Haz que el círculo de la práctica 06 no se salga del lienzo y vuelva cuando llegue al borde del mismo.  
 [Ejemplo](https://github.com/pingaprogramadoras/introP5/tree/master/practicas/practica09)  
-
-[[https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica09/bouncingball.gif]]
+![](https://github.com/pingaprogramadoras/introP5/blob/master/practicas/practica09/bouncingball.gif)
 
 ### Práctica 10
 Prueba a usar la variable de P5 [mouseIsPressed](https://p5js.org/reference/#/p5/mouseIsPressed) para cambiar el color del fondo en la práctica 08 cuando el ratón haga click encima del cuadrado.    
