@@ -1,6 +1,3 @@
-# Introducción
-
-## Recursos
 ### Editores de código online
 * [codepen](https://codepen.io/)
 * [jsbin](https://jsbin.com)
