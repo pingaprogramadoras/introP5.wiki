@@ -1,7 +1,7 @@
 [Home](https://github.com/pingaprogramadoras/introP5/wiki)
 
 [InstallFest](https://github.com/pingaprogramadoras/introP5/wiki/InstallFest)  
-[Introducción](https://github.com/pingaprogramadoras/introP5/wiki/Introducci%C3%B3n)
+[Recursos](https://github.com/pingaprogramadoras/introP5/wiki/Introducci%C3%B3n)
 
 Currículo.  
 [1. Dibujar con P5](https://github.com/pingaprogramadoras/introP5/wiki/Dibujar-con-P5)  
