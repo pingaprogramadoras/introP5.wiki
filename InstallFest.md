@@ -4,7 +4,7 @@
 ### Una IDE (entorno de desarrollo integrado)
 P5.js tiene una IDE propia. Está obsoleta pero aún se puede descargar la última versión que se lanzó en este enlace:
 https://github.com/processing/p5.js-editor/releases/tag/v0.6.2
-En la actualidad se está desarrollando una nueva versión para usarla directamente en el browser.
+También se puede usar un editor online http://alpha.editor.p5js.org/
 
 ### Alternativas
 #### Brackets
