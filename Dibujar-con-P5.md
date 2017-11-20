@@ -69,8 +69,8 @@ Añadir colores a la práctica 00
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica01)
 
 ## Práctica 01 bis  
-[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica02bis/index.html)
-[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica02bis)
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica01bis/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica01bis)
 
 ### Funciones variádicas
 Son funciones de [aridad](https://es.wikipedia.org/wiki/Aridad) indefinida, es decir, que toman un número variable de argumentos.  
