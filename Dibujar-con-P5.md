@@ -68,6 +68,10 @@ Añadir colores a la práctica 00
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica01/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica01)
 
+## Práctica 01 bis  
+[Ejemplo](https://pingaprogramadoras.github.io/introP5/practica02bis/index.html)
+[Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica02bis)
+
 ### Funciones variádicas
 Son funciones de [aridad](https://es.wikipedia.org/wiki/Aridad) indefinida, es decir, que toman un número variable de argumentos.  
 Veamos como ejemplo la función [fill()](https://p5js.org/reference/#/p5/fill).  
