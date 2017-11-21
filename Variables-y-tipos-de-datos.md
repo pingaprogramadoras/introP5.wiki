@@ -39,7 +39,7 @@ Crea variables para almacenar colores y úsalas para colorear figuras.
 [mouseY](https://p5js.org/reference/#/p5/mouseY) es una variable que almacena la posición vertical del ratón en cada momento.
 
 ### Práctica 04
-Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `draw()'. Prueba a cambiar `background()' de `setup()` a `draw()` para ver qué efecto tiene en cada caso.  
+Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `draw()`. Prueba a cambiar `background()` de `setup()` a `draw()` para ver qué efecto tiene en cada caso.  
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica04/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica04)
 
