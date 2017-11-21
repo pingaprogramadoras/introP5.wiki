@@ -44,7 +44,7 @@ Juega con mouseX y mouseY para dibujar cosas interactivas usando la función `dr
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica04)
 
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/docs/practica04/myCanvas.jpg" width="250"/>
-<iframe src="https://pingaprogramadoras.github.io/introP5/practica04bis/index.html"></iframe>
+
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica04bis/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica04bis)   
 <img src="https://github.com/pingaprogramadoras/introP5/blob/master/docs/practica04bis/myCanvas.jpg" width="250"/>
