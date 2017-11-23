@@ -54,8 +54,9 @@ Prueba a complejizar la práctica anterior añadiendo Mouse Events como [mousePr
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica05/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica05)
 
-### Práctica 05bis
-Usando la práctica anterior, prueba a usar mouseX y mouseY para alterar el tamaño y el color, y aprende nuevos eventos como [mouseOut()](https://p5js.org/reference/#/p5/mouseOut) o [keyPressed()](https://p5js.org/reference/#/p5/keyPressed) 
+### Práctica 05 bis
+Usando la práctica anterior, prueba a usar mouseX y mouseY para alterar el tamaño y el color, y aprende nuevos eventos como [mouseOut()](https://p5js.org/reference/#/p5.Element/mouseOut) o [keyPressed()](https://p5js.org/reference/#/p5/keyPressed)
+ 
 [Ejemplo](https://pingaprogramadoras.github.io/introP5/practica05bis/index.html)
 [Código](https://github.com/pingaprogramadoras/introP5/tree/master/docs/practica05bis)
 
